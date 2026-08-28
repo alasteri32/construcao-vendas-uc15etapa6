@@ -1,0 +1,13 @@
+# NetBeans / Java build artifacts
+build/
+dist/
+out/
+sources.txt
+nbproject/private/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Compiled class files
+*.class
